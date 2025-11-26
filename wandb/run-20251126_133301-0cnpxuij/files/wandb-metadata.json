@@ -1,0 +1,27 @@
+{
+  "os": "Linux-4.18.0-553.22.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "python": "CPython 3.13.0",
+  "startedAt": "2025-11-26T18:33:01.413234Z",
+  "program": "/ocean/projects/cis220039p/marveldo/scripts/test_yolo_wandb.py",
+  "codePath": "test_yolo_wandb.py",
+  "codePathLocal": "test_yolo_wandb.py",
+  "email": "wdossmar@andrew.cmu.edu",
+  "root": "/ocean/projects/cis220039p/marveldo/scripts",
+  "host": "br012.ib.bridges2.psc.edu",
+  "executable": "/jet/home/marveldo/yolo_python313/bin/python",
+  "cpu_count": 128,
+  "cpu_count_logical": 256,
+  "disk": {
+    "/": {
+      "total": "315926315008",
+      "used": "31920869376"
+    }
+  },
+  "memory": {
+    "total": "270109249536"
+  },
+  "slurm": {
+    "export_env": "ALL"
+  },
+  "writerId": "e0psdle9x43jxwt5hy8e66j28mkzlqlo"
+}

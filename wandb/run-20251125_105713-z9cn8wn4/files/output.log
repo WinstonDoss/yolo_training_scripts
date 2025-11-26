@@ -1,0 +1,184 @@
+
+                   from  n    params  module                                       arguments
+  0                  -1  1      1856  ultralytics.nn.modules.conv.Conv             [3, 64, 3, 2]
+  1                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]
+  2                  -1  2    173824  ultralytics.nn.modules.block.C3k2            [128, 256, 2, True, 0.25]
+  3                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]
+  4                  -1  2    691712  ultralytics.nn.modules.block.C3k2            [256, 512, 2, True, 0.25]
+  5                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]
+  6                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]
+  7                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]
+  8                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]
+ 10                  -1  2   1455616  ultralytics.nn.modules.block.C2PSA           [512, 512, 2]
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 13                  -1  2   2496512  ultralytics.nn.modules.block.C3k2            [1024, 512, 2, True]
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 16                  -1  2    756736  ultralytics.nn.modules.block.C3k2            [1024, 256, 2, True]
+ 17                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 19                  -1  2   2365440  ultralytics.nn.modules.block.C3k2            [768, 512, 2, True]
+ 20                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 22                  -1  2   2496512  ultralytics.nn.modules.block.C3k2            [1024, 512, 2, True]
+ 23        [16, 19, 22]  1   1411795  ultralytics.nn.modules.head.Detect           [1, [256, 512, 512]]
+YOLO11l summary: 357 layers, 25,311,251 parameters, 25,311,235 gradients, 87.3 GFLOPs
+
+Transferred 1015/1015 items from pretrained weights
+Freezing layer 'model.23.dfl.conv.weight'
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.4±0.1 ms, read: 30.9±11.8 MB/s, size: 592.7 KB)
+[K[34m[1mtrain: [0mScanning /ocean/projects/cis220039p/marveldo/datasets/ugv_combined/labels/train.cache... 1130 images, 6623 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 7753/7753 35.6Mit/s 0.0s
+/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/torch/utils/data/dataloader.py:627: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+[34m[1mval: [0mFast image access ✅ (ping: 0.9±1.5 ms, read: 19.9±9.5 MB/s, size: 317.4 KB)
+[K[34m[1mval: [0mScanning /ocean/projects/cis220039p/marveldo/datasets/ugv_combined/labels/val.cache... 254 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 254/254 709.8Kit/s 0.0s
+/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/torch/utils/data/dataloader.py:627: UserWarning: This DataLoader will create 16 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+Plotting labels to /ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1/labels.jpg...
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and 'momentum=0.937' and determining best 'optimizer', 'lr0' and 'momentum' automatically...
+[34m[1moptimizer:[0m SGD(lr=0.01, momentum=0.9) with parameter groups 167 weight(decay=0.0), 174 weight(decay=0.0005625000000000001), 173 bias(decay=0.0)
+Resuming training /ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1/weights/last.pt from epoch 77 to 100 total epochs
+Image sizes 640 train, 640 val
+Using 8 dataloader workers
+Logging results to [1m/ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1[0m
+Starting training for 100 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     77/100        15G     0.7532     0.9439      1.108          0        640: 100% ━━━━━━━━━━━━ 324/324 2.4it/s 2:16<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 1.2it/s 4.9s0.3ss
+                   all        254        372      0.758      0.874      0.856      0.433
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     78/100        15G     0.7551     0.8935      1.101          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.8ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.3it/s 1.4s0.3s
+                   all        254        372      0.794      0.858      0.863      0.437
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     79/100        15G     0.7332      0.877      1.087          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:020.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.3it/s 1.4s0.3s
+                   all        254        372      0.804      0.866      0.869      0.424
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     80/100      15.1G     0.6886     0.8997       1.06          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:01<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.2it/s 1.4s0.3s
+                   all        254        372      0.854      0.847      0.885      0.423
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     81/100      15.1G     0.7156     0.8765      1.082          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.4it/s 1.4s0.3s
+                   all        254        372       0.74       0.86      0.843      0.387
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     82/100      15.1G     0.7269     0.8763      1.081          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:01<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.4it/s 1.4s0.3s
+                   all        254        372      0.743       0.86      0.843      0.384
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     83/100      15.1G      0.702     0.8343      1.071          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.0it/s 1.5s0.3s
+                   all        254        372      0.714       0.85      0.851       0.39
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     84/100      15.1G     0.7194     0.8714      1.078          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.4it/s 1.4s0.3s
+                   all        254        372      0.832       0.78      0.841      0.409
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     85/100      15.1G     0.6933     0.8832      1.056          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.2it/s 1.4s0.3s
+                   all        254        372      0.875      0.796      0.839      0.412
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     86/100      15.1G     0.7012     0.8557      1.073          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:02<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.5it/s 1.3s0.3s
+                   all        254        372       0.86      0.798      0.851      0.419
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     87/100      15.1G     0.6832     0.8525      1.058          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:02<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.2it/s 1.4s0.3s
+                   all        254        372      0.807      0.793      0.868      0.435
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     88/100      15.1G     0.6886     0.8384       1.06          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:01<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.6it/s 1.3s0.3s
+                   all        254        372      0.752       0.83      0.867      0.435
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     89/100      15.1G     0.6938     0.8276       1.06          1        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:01<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.5it/s 1.3s0.3s
+                   all        254        372      0.746      0.862      0.864      0.439
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     90/100      15.1G     0.6622     0.8183      1.052          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 2:010.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.0it/s 1.5s0.3s
+                   all        254        372      0.774      0.867      0.869       0.43
+Closing dataloader mosaic
+/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/torch/utils/data/dataloader.py:627: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     91/100      15.1G     0.6379     0.8362      1.032          0        640: 100% ━━━━━━━━━━━━ 324/324 2.6it/s 2:04<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.6it/s 1.3s0.3s
+                   all        254        372      0.801      0.866      0.877      0.437
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     92/100      15.1G      0.635     0.8462      1.045          2        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:60<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.7it/s 1.3s0.3s
+                   all        254        372       0.86      0.823      0.881      0.425
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     93/100      15.1G     0.6031     0.8724      1.005          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:60<0.2ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.7it/s 1.3s0.3s
+                   all        254        372      0.852      0.812      0.881      0.432
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     94/100      15.1G     0.5875     0.8443     0.9933          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:60<0.2ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.8it/s 1.3s0.3s
+                   all        254        372      0.843       0.82      0.878      0.428
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     95/100      15.1G     0.5847     0.8323          1          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:600.7sss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.1it/s 1.4s0.3s
+                   all        254        372       0.86      0.822      0.879      0.434
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     96/100      15.1G      0.577     0.8244     0.9888          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:59<0.2ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.5it/s 1.3s0.3s
+                   all        254        372      0.877      0.847      0.883      0.433
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     97/100      15.1G     0.5758      0.811      1.003          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:600.7ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.6it/s 1.3s0.3s
+                   all        254        372      0.886      0.841      0.881      0.424
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     98/100      15.1G     0.5888     0.8428      1.007          2        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:600.7sss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.5it/s 1.3s0.3s
+                   all        254        372      0.897      0.833      0.881      0.421
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K     99/100      15.1G     0.5512     0.8338     0.9794          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:60<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.7it/s 1.3s0.3s
+                   all        254        372      0.912      0.831      0.882      0.421
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K    100/100      15.1G     0.5627     0.8285     0.9818          0        640: 100% ━━━━━━━━━━━━ 324/324 2.7it/s 1:600.7sss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 4.3it/s 1.4s0.3s
+                   all        254        372      0.916      0.836      0.883       0.42
+
+24 epochs completed in 0.824 hours.
+Optimizer stripped from /ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1/weights/last.pt, 51.2MB
+Optimizer stripped from /ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1/weights/best.pt, 51.2MB
+
+Validating /ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1/weights/best.pt...
+Ultralytics 8.3.231 🚀 Python-3.13.0 torch-2.9.1+cu128 CUDA:0 (Tesla V100-SXM2-32GB, 32494MiB)
+YOLO11l summary (fused): 190 layers, 25,280,083 parameters, 0 gradients, 86.6 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 3.1it/s 1.9s0.4s
+                   all        254        372      0.969      0.843       0.91      0.476
+Speed: 0.3ms preprocess, 2.3ms inference, 0.0ms loss, 1.3ms postprocess per image
+Results saved to [1m/ocean/projects/cis220039p/marveldo/ultralytics/runs/ugv_combined_yolov11_run1[0m
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 100 that is less than the current step 101. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.

@@ -1,0 +1,14 @@
+{"time":"2025-11-12T17:11:55.213066305-05:00","level":"INFO","msg":"main: starting server","port-filename":"/var/tmp/tmpiqdamhvd/port-60968.txt","pid":60968,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-11-12T17:11:55.21377787-05:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":60968}
+{"time":"2025-11-12T17:11:55.213729306-05:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/var/tmp/wandb-60968-60981-12939419/socket","Net":"unix"}}
+{"time":"2025-11-12T17:11:55.39611579-05:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.403288762-05:00","level":"INFO","msg":"handleInformInit: received","streamId":"pteum4ti","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.606862385-05:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"pteum4ti","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.661141393-05:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.66119899-05:00","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.661261509-05:00","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.661274389-05:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-11-12T17:11:55.66135285-05:00","level":"INFO","msg":"server: listener closed","addr":{"Name":"/var/tmp/wandb-60968-60981-12939419/socket","Net":"unix"}}
+{"time":"2025-11-12T17:11:55.717469555-05:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.717496183-05:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2025-11-12T17:11:55.717507056-05:00","level":"INFO","msg":"server is closed"}

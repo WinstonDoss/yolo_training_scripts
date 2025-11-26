@@ -1,0 +1,26 @@
+Ultralytics 8.3.231 🚀 Python-3.13.0 torch-2.9.1+cu128
+Traceback (most recent call last):
+  File "/ocean/projects/cis220039p/marveldo/scripts/test_yolo_wandb.py", line 27, in <module>
+    results = model.val(
+        data=data_path,
+    ...<6 lines>...
+        tracker="wandb"
+    )
+  File "/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/ultralytics/engine/model.py", line 611, in val
+    validator(model=self.model)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/ultralytics/engine/validator.py", line 161, in __call__
+    device=select_device(self.args.device) if RANK == -1 else torch.device("cuda", RANK),
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/jet/home/marveldo/yolo_python313/lib/python3.13/site-packages/ultralytics/utils/torch_utils.py", line 198, in select_device
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.
+
+torch.cuda.is_available(): False
+torch.cuda.device_count(): 0
+os.environ['CUDA_VISIBLE_DEVICES']: None
+See https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.

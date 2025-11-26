@@ -1,0 +1,16 @@
+{"time":"2025-11-25T10:57:13.538099887-05:00","level":"INFO","msg":"main: starting server","port-filename":"/var/tmp/tmpopimeb2u/port-58790.txt","pid":58790,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-11-25T10:57:13.542972559-05:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":58790}
+{"time":"2025-11-25T10:57:13.542992004-05:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/var/tmp/wandb-58790-58807-1122161909/socket","Net":"unix"}}
+{"time":"2025-11-25T10:57:13.678366221-05:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-11-25T10:57:13.693551379-05:00","level":"INFO","msg":"handleInformInit: received","streamId":"z9cn8wn4","id":"1(@)"}
+{"time":"2025-11-25T10:57:14.005253858-05:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"z9cn8wn4","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.027185246-05:00","level":"INFO","msg":"handleInformFinish: finish message received","streamId":"z9cn8wn4","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.083588078-05:00","level":"INFO","msg":"handleInformFinish: stream closed","streamId":"z9cn8wn4","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446609571-05:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446664065-05:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446673945-05:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-11-25T11:47:29.446720861-05:00","level":"INFO","msg":"server: listener closed","addr":{"Name":"/var/tmp/wandb-58790-58807-1122161909/socket","Net":"unix"}}
+{"time":"2025-11-25T11:47:29.446749271-05:00","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446789929-05:00","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446798981-05:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2025-11-25T11:47:29.446806744-05:00","level":"INFO","msg":"server is closed"}

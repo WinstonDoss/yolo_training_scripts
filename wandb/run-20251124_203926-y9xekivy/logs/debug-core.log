@@ -1,0 +1,6 @@
+{"time":"2025-11-24T20:39:26.655887817-05:00","level":"INFO","msg":"main: starting server","port-filename":"/var/tmp/tmpfy6nddpn/port-36691.txt","pid":36691,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-11-24T20:39:26.657326347-05:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/var/tmp/wandb-36691-36702-204102826/socket","Net":"unix"}}
+{"time":"2025-11-24T20:39:26.657451701-05:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":36691}
+{"time":"2025-11-24T20:39:26.842693379-05:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-11-24T20:39:26.84763238-05:00","level":"INFO","msg":"handleInformInit: received","streamId":"y9xekivy","id":"1(@)"}
+{"time":"2025-11-24T20:39:27.055000596-05:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"y9xekivy","id":"1(@)"}

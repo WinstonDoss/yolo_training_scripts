@@ -1,0 +1,229 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            tdsu9pu187kwq2ud7lkhuqgvumzhipp4:
+                codePath: train_yolo_wandb.py
+                codePathLocal: train_yolo_wandb.py
+                cpu_count: 40
+                cpu_count_logical: 40
+                cudaVersion: "12.6"
+                disk:
+                    /:
+                        total: "315926315008"
+                        used: "24689721344"
+                email: wdossmar@andrew.cmu.edu
+                executable: /jet/home/marveldo/yolo_env/bin/python
+                gpu: Tesla V100-SXM2-32GB
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Volta
+                      cudaCores: 5120
+                      memoryTotal: "34359738368"
+                      name: Tesla V100-SXM2-32GB
+                      uuid: GPU-ce6143ba-6bec-9410-3aaf-73c5f1ccc112
+                host: v018.ib.bridges2.psc.edu
+                memory:
+                    total: "540673687552"
+                os: Linux-4.18.0-553.22.1.el8_10.x86_64-x86_64-with-glibc2.2.5
+                program: train_yolo_wandb.py
+                python: CPython 3.8.6
+                root: /ocean/projects/cis220039p/marveldo/scripts
+                slurm:
+                    cluster_name: bridges2
+                    conf: /var/spool/slurm/d/conf-cache/slurm.conf
+                    cpus_on_node: "2"
+                    export_env: ALL
+                    gpus_on_node: "1"
+                    gtids: "0"
+                    job_account: cis220039p
+                    job_cpus_per_node: "2"
+                    job_cpus_per_node_pack_group_0: "2"
+                    job_gid: "25480"
+                    job_gpus: "3"
+                    job_id: "35923994"
+                    job_name: Interact
+                    job_nodelist: v018
+                    job_num_nodes: "1"
+                    job_partition: GPU-shared
+                    job_qos: gpuinteract
+                    job_uid: "100233"
+                    job_user: marveldo
+                    jobid: "35923994"
+                    launch_node_ipaddr: 10.8.11.32
+                    localid: "0"
+                    mpi_type: none
+                    nnodes: "1"
+                    node_aliases: (null)
+                    nodeid: "0"
+                    nodelist: v018
+                    nprocs: "2"
+                    ntasks: "2"
+                    prio_process: "0"
+                    procid: "0"
+                    pty_port: "36511"
+                    pty_win_col: "203"
+                    pty_win_row: "56"
+                    script_context: prolog_task
+                    srun_comm_host: 10.8.11.32
+                    srun_comm_port: "34495"
+                    step_id: "4294967290"
+                    step_launcher_port: "34495"
+                    step_nodelist: v018
+                    step_num_nodes: "1"
+                    step_num_tasks: "1"
+                    step_tasks_per_node: "1"
+                    stepid: "4294967290"
+                    submit_dir: /jet/home/marveldo
+                    submit_host: br014.ib.bridges2.psc.edu
+                    task_pid: "55018"
+                    tasks_per_node: "2"
+                    topology_addr: v018
+                    topology_addr_pattern: node
+                    working_cluster: bridges2:br003:6810:9728:109
+                startedAt: "2025-11-12T22:32:45.645939Z"
+                writerId: tdsu9pu187kwq2ud7lkhuqgvumzhipp4
+        m: []
+        python_version: 3.8.6
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 61
+            "4": 3.8.6
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": linux-x86_64
+        visualize:
+            curves/F1-Confidence(B):
+                panel_config:
+                    fieldSettings:
+                        class: class
+                        x: x
+                        "y": "y"
+                    panelDefId: wandb/area-under-curve/v0
+                    stringSettings:
+                        title: F1-Confidence(B)
+                        x-axis-title: Confidence
+                        y-axis-title: F1
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: curves/F1-Confidence(B)_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+            curves/Precision-Confidence(B):
+                panel_config:
+                    fieldSettings:
+                        class: class
+                        x: x
+                        "y": "y"
+                    panelDefId: wandb/area-under-curve/v0
+                    stringSettings:
+                        title: Precision-Confidence(B)
+                        x-axis-title: Confidence
+                        y-axis-title: Precision
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: curves/Precision-Confidence(B)_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+            curves/Precision-Recall(B):
+                panel_config:
+                    fieldSettings:
+                        class: class
+                        x: x
+                        "y": "y"
+                    panelDefId: wandb/area-under-curve/v0
+                    stringSettings:
+                        title: Precision-Recall(B)
+                        x-axis-title: Recall
+                        y-axis-title: Precision
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: curves/Precision-Recall(B)_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+            curves/Recall-Confidence(B):
+                panel_config:
+                    fieldSettings:
+                        class: class
+                        x: x
+                        "y": "y"
+                    panelDefId: wandb/area-under-curve/v0
+                    stringSettings:
+                        title: Recall-Confidence(B)
+                        x-axis-title: Confidence
+                        y-axis-title: Recall
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: curves/Recall-Confidence(B)_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
